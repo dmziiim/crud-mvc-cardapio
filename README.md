@@ -163,6 +163,6 @@ Passo a passo de uso:
 
 ---
 
-## 7. Histórico de commits
+## 6. Histórico de commits
 
 O desenvolvimento foi registrado em commits por etapa (estrutura, requisitos, wireframe, UML, `model`, `view`, `controller`, `main` e documentação). Veja a aba *Commits* do repositório.
