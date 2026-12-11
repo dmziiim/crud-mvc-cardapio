@@ -147,8 +147,8 @@ O arquivo é criado automaticamente na primeira gravação, dentro da pasta `cru
 Requisito: **Python 3.8 ou superior** (nenhuma biblioteca externa).
 
 ```bash
-git clone <link-do-repositorio>
-cd <nome-do-repositorio>/crud_mvc_funcional
+git clone https://github.com/dmziiim/crud-mvc-cardapio.git
+cd crud-mvc-cardapio/crud_mvc_funcional
 python main.py        # no Linux/macOS pode ser: python3 main.py
 ```
 
