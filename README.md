@@ -163,10 +163,6 @@ Passo a passo de uso:
 
 ---
 
-## 6. Vídeo explicativo
-
-Link: _[colar aqui o link do vídeo]_ — Parte 1 (desenvolvimento ao vivo de Create/Read/JSON) e Parte 2 (demonstração completa, erros e cores).
-
 ## 7. Histórico de commits
 
 O desenvolvimento foi registrado em commits por etapa (estrutura, requisitos, wireframe, UML, `model`, `view`, `controller`, `main` e documentação). Veja a aba *Commits* do repositório.
