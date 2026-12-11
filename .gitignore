@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+crud_mvc_funcional/dados.json
+crud_mvc_funcional/dados.json.tmp
+crud_mvc_funcional/dados.json.bak
